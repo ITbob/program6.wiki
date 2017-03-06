@@ -9,6 +9,6 @@ Welcome to the program6 wiki!
 
 
 ### Map hexa
-* http://www.redblobgames.com/grids/hexagons/implementation.html
+* http://www.redblobgames.com/grids/hexagons/ ([theory](http://www.redblobgames.com/grids/hexagons/), [implementation](http://www.redblobgames.com/grids/hexagons/implementation.html))
 * https://tbswithunity3d.wordpress.com/2012/02/23/hexagonal-grid-path-finding-using-a-algorithm/
 * https://github.com/wesnoth/wesnoth
