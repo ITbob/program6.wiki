@@ -5,6 +5,7 @@ Welcome to the program6 wiki!
 * http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html
 * https://www.raywenderlich.com/4946/introduction-to-a-pathfinding
 * https://en.wikipedia.org/wiki/A*_search_algorithm
+* https://www.youtube.com/watch?v=ySN5Wnu88nE
 
 
 ### Map hexa
